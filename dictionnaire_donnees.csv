@@ -1,0 +1,8 @@
+﻿Variable,Description,Type,Unite,Valeurs possibles,Valeurs manquantes (%),Utilite,Remarks
+species,Espece du manchot,Categoriel nominal,Sans unite,"Adelie, Chinstrap, Gentoo",0.0,Utile,No missing values
+island,Ile ou le manchot a ete observe,Categoriel nominal,Sans unite,"Torgersen, Biscoe, Dream",0.0,A surveiller,Possible link with species
+bill_length_mm,Longueur du bec,Numerique continu,mm,32.1 - 59.6,0.58,Utile,2 missing
+bill_depth_mm,Profondeur du bec,Numerique continu,mm,13.1 - 21.5,0.58,Utile,2 missing
+flipper_length_mm,Longueur de la nageoire,Numerique continu,mm,172 - 231,0.58,Utile,2 missing
+body_mass_g,Masse corporelle,Numerique continu,g,2700 - 6300,0.58,Utile,2 missing
+sex,Sexe du manchot,Categoriel nominal,Sans unite,"Male, Female",3.2,Utile,11 missing
